@@ -23,4 +23,5 @@ Derived consumer parameters:
 - Starting wealth:
    - "aNrmInitMean": 2.79433936935,  # calculated using dashboard from default init_portfolio stats, ln(16.35182266895578) 
   - Derived from Risky expectations, preferences, income shocks.
+  - code for [computing expected return from dividend stats](https://github.com/sbenthall/SHARKFin/blob/master/sharkfin/expectations.py#L118-L131)
 
