@@ -1,12 +1,26 @@
-Consumer parameters:
+Consumer parameter assumptions:
 
-"PermGroFac": 1.0,
-"Rfree": 1.0,
-### These are placeholders that will be set when the system is set up.
-"CRRA": 5,
+- "PermGroFac": 1.0,
+- "Rfree": 1.0,
+- "CRRA": 5,
+- "DiscFac" : 0.90 (quarterly?!)
+- LivPrb : 1.0
+- Infinite horizon (cycles = 0)
+- permanent income shocks standard deviation ... (Scaled to quarterly?!)
+- transitory income shock standard deviation ... (Scaled to quarterly?!)
 
+... what else?
 
-"cycles": 0,  # issue 186
-# ln(16.35182266895578) from Numerical Buffer Stock notebook using default params
-"aNrmInitMean": 2.79433936935,  # calculated using dashboard from default init_portfolio stats
+Economic system assumptions:
+- Dividend growth rate
+- Dividend shock standard deviation.
+- One consumer 'period' is a quarter.
+- Number of days in a quarter: 60.
+
+Derived consumer parameters: 
+
+- Risky expectations are derived from the dividend growth and shock rates. (they reflect full rate of return which include dividend/price growth and payout)
+- Starting wealth:
+   - "aNrmInitMean": 2.79433936935,  # calculated using dashboard from default init_portfolio stats, ln(16.35182266895578) 
+  - Derived from Risky expectations, preferences, income shocks.
 
